@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>コラム｜いろどり帖</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sun:#ffd23f; --cream:#fff4cc; --orange:#ff7a1a; --tangerine:#ff9f43;
+  --brown:#4a2410; --white:#fffdf5; --pink:#ff5d73;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;color:var(--brown);background:var(--cream);line-height:1.8;font-size:16px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
+h1,h2{font-family:"Dela Gothic One","Zen Maru Gothic",sans-serif;font-weight:400;line-height:1.3}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+
+header{background:var(--sun);border-bottom:4px solid var(--brown)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding-top:12px;padding-bottom:12px}
+.logo{font-family:"Dela Gothic One",sans-serif;font-size:1.4rem;text-decoration:none}
+nav ul{display:flex;gap:6px;list-style:none;flex-wrap:wrap}
+nav a{display:block;padding:4px 14px;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid transparent}
+nav a:hover,nav a[aria-current]{background:var(--white);border-color:var(--brown)}
+
+.hero{background:var(--sun);padding:40px 0 64px;position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{font-size:clamp(2rem,5.5vw,3.2rem)}
+.hero h1 span{background:var(--orange);color:var(--white);padding:0 .25em;border-radius:.3em;display:inline-block;transform:rotate(-2deg)}
+.hero p{margin:12px 0 18px;max-width:32em}
+.jump{display:flex;gap:8px;flex-wrap:wrap;list-style:none}
+.jump a{display:block;background:var(--white);border:2px solid var(--brown);border-radius:999px;padding:2px 16px;text-decoration:none;font-weight:700}
+.jump a:hover{background:var(--brown);color:var(--white)}
+.blob{position:absolute;border-radius:50%;z-index:0}
+.b1{width:200px;height:200px;background:var(--tangerine);right:-60px;bottom:-100px}
+.b2{width:100px;height:100px;background:var(--pink);right:18%;top:-36px;opacity:.8}
+.wave{display:block;width:100%;height:40px;margin-top:-39px;position:relative}
+
+section{padding:48px 0}
+h2{font-size:clamp(1.5rem,3.5vw,2rem);margin-bottom:6px}
+.lead{margin-bottom:24px}
+.orange-band{background:var(--orange);color:var(--white)}
+.orange-band h2,.orange-band .lead{color:var(--white)}
+
+/* イラスト */
+.illust{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+figure{background:var(--white);border:3px solid var(--brown);border-radius:18px;overflow:hidden;color:var(--brown)}
+.frame{aspect-ratio:4/3;display:grid;place-items:center;font-size:2.4rem;border-bottom:3px solid var(--brown)}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+figcaption{padding:10px 16px;font-size:.92rem}
+figcaption b{display:block;font-size:1rem}
+
+/* 4コマ */
+.koma{max-width:360px;display:grid;gap:12px;margin:0 auto}
+.panel{background:var(--white);color:var(--brown);border:3px solid var(--brown);border-radius:12px;padding:12px 16px;display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:center;min-height:96px}
+.panel .pic{font-size:2.2rem;text-align:center}
+.panel .no{font-size:.75rem;opacity:.65;display:block}
+.koma-title{text-align:center;margin-bottom:14px;font-weight:700}
+
+/* 小論文 */
+.essay{background:var(--white);border:3px solid var(--brown);border-radius:20px;padding:28px clamp(18px,4vw,40px);max-width:720px}
+.essay h3{font-family:"Dela Gothic One","Zen Maru Gothic",sans-serif;font-weight:400;font-size:1.4rem;line-height:1.4;margin:4px 0 14px}
+.meta{font-size:.85rem;opacity:.7}
+.essay p{margin-bottom:1em}
+.essay h4{display:inline-block;background:var(--sun);border:2px solid var(--brown);border-radius:999px;padding:0 12px;font-size:.85rem;margin:6px 0 4px}
+.note{margin-top:20px;font-size:.9rem;opacity:.75}
+
+footer{background:var(--brown);color:var(--cream);padding:28px 0;text-align:center;font-size:.9rem}
+footer a{margin:0 8px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">いろどり帖</a>
+    <nav aria-label="メインメニュー">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="blog.html">ブログ</a></li>
+        <li><a href="column.html" aria-current="page">コラム</a></li>
+        <li><a href="about.html">このサイトについて</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <span class="blob b1"></span><span class="blob b2"></span>
+  <div class="wrap">
+    <h1>コ<span>ラム</span></h1>
+    <p>好きなイラストや自分の絵、4コマ、ちょっとした小論文を置いています。</p>
+    <ul class="jump">
+      <li><a href="#illust">イラスト</a></li>
+      <li><a href="#koma">4コマ</a></li>
+      <li><a href="#essay">小論文</a></li>
+    </ul>
+  </div>
+</div>
+<svg class="wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C150 40 300 40 450 20 S750 0 900 20 S1100 40 1200 10 V0 Z" fill="#ffd23f"/></svg>
+
+<section id="illust">
+  <div class="wrap">
+    <h2>イラスト</h2>
+    <p class="lead">お気に入りの絵や、自分で描いた絵を並べる棚です。</p>
+    <div class="illust">
+      <!-- 絵を入れるときは、<div class="frame">の中身を <img src="画像ファイル名" alt="絵の説明"> に差し替える -->
+      <figure><div class="frame" style="background:var(--sun)">🖼️</div><figcaption><b>タイトル1</b>ここに絵の説明</figcaption></figure>
+      <figure><div class="frame" style="background:var(--tangerine)">🌅</div><figcaption><b>タイトル2</b>ここに絵の説明</figcaption></figure>
+      <figure><div class="frame" style="background:var(--pink)">🌸</div><figcaption><b>タイトル3</b>ここに絵の説明</figcaption></figure>
+      <figure><div class="frame" style="background:var(--cream)">🐱</div><figcaption><b>タイトル4</b>ここに絵の説明</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="koma" class="orange-band">
+  <div class="wrap">
+    <h2>4コマ</h2>
+    <p class="lead">イラスト好きの「あるある」を4コマにしました。（絵の代わりに仮の内容を入れています）</p>
+    <p class="koma-title">「どこが好き？」</p>
+    <div class="koma">
+      <div class="panel"><div class="pic">😍</div><div><span class="no">1コマ目</span>この絵、すき…！</div></div>
+      <div class="panel"><div class="pic">🔍</div><div><span class="no">2コマ目</span>線がやわらかくて、色もきれい…</div></div>
+      <div class="panel"><div class="pic">🤔</div><div><span class="no">3コマ目</span>「どこが好き？」と聞かれて考える</div></div>
+      <div class="panel"><div class="pic">😅</div><div><span class="no">4コマ目</span>出てきた言葉は「なんかいい」だけ</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="essay">
+  <div class="wrap">
+    <h2>小論文</h2>
+    <p class="lead">イラストについて思ったことを、短くまとめた軽い読みものです。</p>
+    <article class="essay">
+      <span class="meta"><time datetime="2026-10-08">2026.10.08</time></span>
+      <h3>イラストの「好き」を言葉にする</h3>
+      <h4>はじめに</h4>
+      <p>好きなイラストに出会うと、まず「いいな」と感じる。けれど、どこがいいのかと聞かれると、案外うまく答えられない。この文章では、その「好き」を少しだけ言葉にしてみたい。</p>
+      <h4>本文</h4>
+      <p>好きな理由は、たいてい線、色、光、構図のどれかに隠れている。たとえば、やわらかい線に惹かれるのか、はっきりした配色に惹かれるのか。見る順番を決めて眺めるだけで、「なんかいい」は少しずつ具体的になっていく。</p>
+      <h4>おわりに</h4>
+      <p>言葉にすると、同じ絵がもっと楽しく見えてくる。うまく言えなくてもかまわない。考えながら眺める時間そのものが、イラストを好きでいることのたのしさだと思う。</p>
+    </article>
+    <p class="note">新しい記事は、<code>&lt;article class="essay"&gt;</code>のブロックをコピーして足してね。</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><a href="index.html">ホーム</a><a href="blog.html">ブログ</a><a href="column.html">コラム</a><a href="about.html">このサイトについて</a></p>
+  <p>© いろどり帖</p>
+</footer>
+
+</body>
+</html>
