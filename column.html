@@ -69,6 +69,17 @@ figcaption b{display:block;font-size:1rem}
 .essay h4{display:inline-block;background:var(--sun);border:2px solid var(--brown);border-radius:999px;padding:0 12px;font-size:.85rem;margin:6px 0 4px}
 .note{margin-top:20px;font-size:.9rem;opacity:.75}
 
+
+/* 特集リンクボックス */
+.reports{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.report{display:flex;align-items:center;gap:16px;background:var(--white);border:3px solid var(--brown);border-radius:20px;padding:20px 22px;text-decoration:none;box-shadow:6px 6px 0 var(--brown);transition:transform .15s,box-shadow .15s}
+.report:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--orange)}
+.report .ico{flex-shrink:0;width:64px;height:64px;display:grid;place-items:center;font-size:2rem;border:3px solid var(--brown);border-radius:18px;background:var(--sun)}
+.report:nth-child(2) .ico{background:var(--pink)}
+.report b{display:block;font-family:"Dela Gothic One","Zen Maru Gothic",sans-serif;font-weight:400;font-size:1.2rem;line-height:1.4}
+.report small{display:block;font-size:.88rem;opacity:.75;line-height:1.6}
+.report .go{display:inline-block;margin-top:6px;font-weight:700;color:var(--orange)}
+
 footer{background:var(--brown);color:var(--cream);padding:28px 0;text-align:center;font-size:.9rem}
 footer a{margin:0 8px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -97,6 +108,7 @@ footer a{margin:0 8px}
     <h1>コ<span>ラム</span></h1>
     <p>好きなイラストや自分の絵、4コマ、ちょっとした小論文を置いています。</p>
     <ul class="jump">
+      <li><a href="#report">特集</a></li>
       <li><a href="#illust">イラスト</a></li>
       <li><a href="#koma">4コマ</a></li>
       <li><a href="#essay">小論文</a></li>
@@ -104,6 +116,17 @@ footer a{margin:0 8px}
   </div>
 </div>
 <svg class="wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C150 40 300 40 450 20 S750 0 900 20 S1100 40 1200 10 V0 Z" fill="#ffd23f"/></svg>
+
+<section id="report">
+  <div class="wrap">
+    <h2>特集ページ</h2>
+    <p class="lead">じっくり読める、まとめページです。</p>
+    <div class="reports">
+      <a class="report" href="report1.html"><div class="ico">🖌️</div><div><b>クリスタの使い方</b><small>ブラシやレイヤーなど、使い方のメモ</small><span class="go">読む →</span></div></a>
+      <a class="report" href="report2.html"><div class="ico">👤</div><div><b>イラストに関する人物</b><small>イラストにまつわる人物のまとめ</small><span class="go">読む →</span></div></a>
+    </div>
+  </div>
+</section>
 
 <section id="illust">
   <div class="wrap">
