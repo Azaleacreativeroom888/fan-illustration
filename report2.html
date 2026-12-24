@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>イラストに関する人物｜いろどり帖</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--sun:#ffd23f;--cream:#fff4cc;--orange:#ff7a1a;--tangerine:#ff9f43;--brown:#4a2410;--white:#fffdf5;--pink:#ff5d73}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;color:var(--brown);background:var(--cream);line-height:1.85;font-size:16px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{background:var(--sun);border-bottom:4px solid var(--brown)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding-top:12px;padding-bottom:12px}
+.logo{font-family:"Dela Gothic One",sans-serif;font-size:1.4rem;text-decoration:none}
+nav ul{display:flex;gap:6px;list-style:none;flex-wrap:wrap}
+nav a{display:block;padding:4px 14px;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid transparent}
+nav a:hover,nav a[aria-current]{background:var(--white);border-color:var(--brown)}
+.stripe{height:10px;background:repeating-linear-gradient(90deg,var(--orange) 0 24px,var(--sun) 24px 48px,var(--pink) 48px 72px,var(--sun) 72px 96px)}
+main{max-width:900px;margin:0 auto;padding:28px 20px 20px}
+.back{display:inline-block;margin-bottom:14px;font-weight:700;text-decoration:none;border-bottom:2px solid var(--orange)}
+.back:hover{color:var(--orange)}
+.article{background:var(--white);border:3px solid var(--brown);border-radius:20px;padding:26px clamp(18px,4vw,38px) 36px;box-shadow:8px 8px 0 var(--brown)}
+.article h1{font-family:"Dela Gothic One","Zen Maru Gothic",sans-serif;font-weight:400;font-size:clamp(1.5rem,4vw,2rem);line-height:1.35;padding-bottom:6px;border-bottom:4px solid var(--orange)}
+.tagline{font-size:.85rem;opacity:.7;margin:8px 0 14px}
+.article p{margin:.5em 0 .9em}
+.article h2{font-family:"Dela Gothic One","Zen Maru Gothic",sans-serif;font-weight:400;font-size:1.35rem;line-height:1.4;margin:1.6em 0 .5em;padding:2px 12px;background:var(--sun);border:3px solid var(--brown);border-radius:12px}
+.article h3{font-size:1.1rem;margin:1.2em 0 .3em;padding-left:10px;border-left:6px solid var(--orange)}
+.article ul{margin:.4em 0 .9em 1.4em}
+.article li{margin:.2em 0}
+.tip{background:var(--cream);border:3px dashed var(--orange);border-radius:14px;padding:10px 16px;margin:.8em 0 1em;font-size:.92rem}
+kbd{font-family:inherit;font-size:.85em;font-weight:700;background:var(--sun);border:2px solid var(--brown);border-radius:6px;padding:0 6px;white-space:nowrap}
+.toc{max-width:440px;background:var(--cream);border:3px solid var(--brown);border-radius:16px;box-shadow:5px 5px 0 var(--orange);margin:16px 0 28px;font-size:.92rem;line-height:1.7;overflow:hidden}
+.toc summary{cursor:pointer;list-style:none;background:var(--orange);color:var(--white);padding:8px 16px;font-family:"Dela Gothic One",sans-serif;display:flex;justify-content:space-between;gap:10px}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary::after{content:"▲ とじる";font-family:"Zen Maru Gothic",sans-serif;font-size:.75rem;font-weight:700;align-self:center}
+.toc:not([open]) summary::after{content:"▼ ひらく"}
+.toc ol{list-style:none;counter-reset:t1;padding:12px 18px 14px}
+.toc ol>li{counter-increment:t1;margin:4px 0}
+.toc ol>li>a{display:flex;gap:10px;align-items:baseline;font-weight:700;text-decoration:none}
+.toc ol>li>a::before{content:counter(t1,decimal-leading-zero);flex-shrink:0;min-width:28px;text-align:center;font-size:.72rem;color:var(--white);background:var(--pink);border-radius:999px;padding:0 4px}
+.toc a:hover{color:var(--orange)}
+.notes{margin-top:2em;font-size:.82rem;opacity:.75;border-top:2px dotted var(--brown);padding-top:10px}
+.table-wrap{margin-top:14px}
+table{width:100%;border-collapse:separate;border-spacing:0;border:3px solid var(--brown);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:2px solid var(--brown)}
+thead th{background:var(--orange);color:var(--white)}
+tbody tr:nth-child(even){background:var(--cream)}
+tbody tr:last-child td{border-bottom:none}
+td.nm{font-weight:700;white-space:nowrap}
+td.yr{white-space:nowrap}
+footer{margin-top:56px;background:var(--brown);color:var(--cream);padding:28px 0;text-align:center;font-size:.9rem}
+footer a{margin:0 8px}
+@media(max-width:640px){
+  thead{position:absolute;left:-9999px}
+  table,tbody,tr,td{display:block;width:100%}
+  tr{padding:10px 4px;border-bottom:2px solid var(--brown)}
+  tbody tr:last-child{border-bottom:none}
+  td{border:none;padding:2px 12px}
+  td::before{content:attr(data-label)"：";font-size:.78rem;font-weight:700;color:var(--orange)}
+  td.nm,td.yr{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">いろどり帖</a>
+    <nav aria-label="メインメニュー">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="blog.html">ブログ</a></li>
+        <li><a href="column.html" aria-current="page">コラム</a></li>
+        <li><a href="about.html">このサイトについて</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<div class="stripe"></div>
+<main>
+  <a class="back" href="column.html">← コラムへ戻る</a>
+  <article class="article">
+    <h1>イラストに関する人物</h1>
+    <p class="tagline">いろどり帖 コラムより</p>
+    <p>この項目では、イラストや絵本、挿絵の歴史に関わりの深い人物を、生まれた年の順に一覧にして記述する。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">名前</th><th scope="col">生没年（生誕〜死亡）</th><th scope="col">解説</th></tr></thead>
+        <tbody>
+          <tr><td class="nm" data-label="名前">葛飾北斎</td><td class="yr" data-label="生没年">1760年〜1849年</td><td data-label="解説">江戸時代の浮世絵師。代表作に『冨嶽三十六景』があり、絵の手本集『北斎漫画』でも知られる。海外の芸術家にも大きな影響を与えた。</td></tr>
+          <tr><td class="nm" data-label="名前">歌川広重</td><td class="yr" data-label="生没年">1797年〜1858年</td><td data-label="解説">江戸時代の浮世絵師。『東海道五拾三次』などの風景画で人気を集め、旅情あふれる構図と色づかいが特徴。</td></tr>
+          <tr><td class="nm" data-label="名前">ジョン・テニエル</td><td class="yr" data-label="生没年">1820年〜1914年</td><td data-label="解説">イギリスの挿絵画家。『不思議の国のアリス』などの挿絵で知られ、風刺雑誌『パンチ』でも活躍した。</td></tr>
+          <tr><td class="nm" data-label="名前">アルフォンス・ミュシャ</td><td class="yr" data-label="生没年">1860年〜1939年</td><td data-label="解説">チェコ出身の画家・イラストレーター。流れるような曲線と装飾的な構図で、アール・ヌーヴォーを代表する人物。ポスターの仕事でとくに有名。</td></tr>
+          <tr><td class="nm" data-label="名前">ビアトリクス・ポター</td><td class="yr" data-label="生没年">1866年〜1943年</td><td data-label="解説">イギリスの絵本作家。『ピーターラビットのおはなし』の作者で、動物や自然を細やかな水彩で描いた。</td></tr>
+          <tr><td class="nm" data-label="名前">竹久夢二</td><td class="yr" data-label="生没年">1884年〜1934年</td><td data-label="解説">大正ロマンを代表する画家・詩人。うれいを帯びた女性を描いた「夢二式美人」で知られ、本の装丁や挿絵も多く手がけた。</td></tr>
+          <tr><td class="nm" data-label="名前">ノーマン・ロックウェル</td><td class="yr" data-label="生没年">1894年〜1978年</td><td data-label="解説">アメリカのイラストレーター。雑誌『サタデー・イブニング・ポスト』の表紙を長年描き、庶民の暮らしをあたたかく表現した。</td></tr>
+          <tr><td class="nm" data-label="名前">いわさきちひろ</td><td class="yr" data-label="生没年">1918年〜1974年</td><td data-label="解説">日本の絵本画家。にじむような水彩で子どもを描き、やわらかな画風で多くの人に親しまれている。</td></tr>
+          <tr><td class="nm" data-label="名前">鳥山明</td><td class="yr" data-label="生没年">1955年〜2024年</td><td data-label="解説">日本の漫画家・イラストレーター。『Dr.スランプ』『ドラゴンボール』の作者で、ゲーム『ドラゴンクエスト』のキャラクターデザインでも知られる。</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="notes">この一覧は学習記録として個人が作成したものであり、今後の学習にあわせて人物を加筆・修正される。</p>
+
+  </article>
+</main>
+<footer>
+  <p><a href="index.html">ホーム</a><a href="blog.html">ブログ</a><a href="column.html">コラム</a><a href="about.html">このサイトについて</a></p>
+  <p>© いろどり帖</p>
+</footer>
+</body>
+</html>
