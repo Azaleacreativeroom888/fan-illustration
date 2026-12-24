@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>クリスタの使い方｜いろどり帖</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--sun:#ffd23f;--cream:#fff4cc;--orange:#ff7a1a;--tangerine:#ff9f43;--brown:#4a2410;--white:#fffdf5;--pink:#ff5d73}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;color:var(--brown);background:var(--cream);line-height:1.85;font-size:16px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{background:var(--sun);border-bottom:4px solid var(--brown)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding-top:12px;padding-bottom:12px}
+.logo{font-family:"Dela Gothic One",sans-serif;font-size:1.4rem;text-decoration:none}
+nav ul{display:flex;gap:6px;list-style:none;flex-wrap:wrap}
+nav a{display:block;padding:4px 14px;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid transparent}
+nav a:hover,nav a[aria-current]{background:var(--white);border-color:var(--brown)}
+.stripe{height:10px;background:repeating-linear-gradient(90deg,var(--orange) 0 24px,var(--sun) 24px 48px,var(--pink) 48px 72px,var(--sun) 72px 96px)}
+main{max-width:900px;margin:0 auto;padding:28px 20px 20px}
+.back{display:inline-block;margin-bottom:14px;font-weight:700;text-decoration:none;border-bottom:2px solid var(--orange)}
+.back:hover{color:var(--orange)}
+.article{background:var(--white);border:3px solid var(--brown);border-radius:20px;padding:26px clamp(18px,4vw,38px) 36px;box-shadow:8px 8px 0 var(--brown)}
+.article h1{font-family:"Dela Gothic One","Zen Maru Gothic",sans-serif;font-weight:400;font-size:clamp(1.5rem,4vw,2rem);line-height:1.35;padding-bottom:6px;border-bottom:4px solid var(--orange)}
+.tagline{font-size:.85rem;opacity:.7;margin:8px 0 14px}
+.article p{margin:.5em 0 .9em}
+.article h2{font-family:"Dela Gothic One","Zen Maru Gothic",sans-serif;font-weight:400;font-size:1.35rem;line-height:1.4;margin:1.6em 0 .5em;padding:2px 12px;background:var(--sun);border:3px solid var(--brown);border-radius:12px}
+.article h3{font-size:1.1rem;margin:1.2em 0 .3em;padding-left:10px;border-left:6px solid var(--orange)}
+.article ul{margin:.4em 0 .9em 1.4em}
+.article li{margin:.2em 0}
+.tip{background:var(--cream);border:3px dashed var(--orange);border-radius:14px;padding:10px 16px;margin:.8em 0 1em;font-size:.92rem}
+kbd{font-family:inherit;font-size:.85em;font-weight:700;background:var(--sun);border:2px solid var(--brown);border-radius:6px;padding:0 6px;white-space:nowrap}
+.toc{max-width:440px;background:var(--cream);border:3px solid var(--brown);border-radius:16px;box-shadow:5px 5px 0 var(--orange);margin:16px 0 28px;font-size:.92rem;line-height:1.7;overflow:hidden}
+.toc summary{cursor:pointer;list-style:none;background:var(--orange);color:var(--white);padding:8px 16px;font-family:"Dela Gothic One",sans-serif;display:flex;justify-content:space-between;gap:10px}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary::after{content:"▲ とじる";font-family:"Zen Maru Gothic",sans-serif;font-size:.75rem;font-weight:700;align-self:center}
+.toc:not([open]) summary::after{content:"▼ ひらく"}
+.toc ol{list-style:none;counter-reset:t1;padding:12px 18px 14px}
+.toc ol>li{counter-increment:t1;margin:4px 0}
+.toc ol>li>a{display:flex;gap:10px;align-items:baseline;font-weight:700;text-decoration:none}
+.toc ol>li>a::before{content:counter(t1,decimal-leading-zero);flex-shrink:0;min-width:28px;text-align:center;font-size:.72rem;color:var(--white);background:var(--pink);border-radius:999px;padding:0 4px}
+.toc a:hover{color:var(--orange)}
+.notes{margin-top:2em;font-size:.82rem;opacity:.75;border-top:2px dotted var(--brown);padding-top:10px}
+.table-wrap{margin-top:14px}
+table{width:100%;border-collapse:separate;border-spacing:0;border:3px solid var(--brown);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:2px solid var(--brown)}
+thead th{background:var(--orange);color:var(--white)}
+tbody tr:nth-child(even){background:var(--cream)}
+tbody tr:last-child td{border-bottom:none}
+td.nm{font-weight:700;white-space:nowrap}
+td.yr{white-space:nowrap}
+footer{margin-top:56px;background:var(--brown);color:var(--cream);padding:28px 0;text-align:center;font-size:.9rem}
+footer a{margin:0 8px}
+@media(max-width:640px){
+  thead{position:absolute;left:-9999px}
+  table,tbody,tr,td{display:block;width:100%}
+  tr{padding:10px 4px;border-bottom:2px solid var(--brown)}
+  tbody tr:last-child{border-bottom:none}
+  td{border:none;padding:2px 12px}
+  td::before{content:attr(data-label)"：";font-size:.78rem;font-weight:700;color:var(--orange)}
+  td.nm,td.yr{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">いろどり帖</a>
+    <nav aria-label="メインメニュー">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="blog.html">ブログ</a></li>
+        <li><a href="column.html" aria-current="page">コラム</a></li>
+        <li><a href="about.html">このサイトについて</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<div class="stripe"></div>
+<main>
+  <a class="back" href="column.html">← コラムへ戻る</a>
+  <article class="article">
+    <h1>クリスタの使い方</h1>
+    <p class="tagline">いろどり帖 コラムより</p>
+    <p>この項目では、ペイントソフト「CLIP STUDIO PAINT（クリップスタジオペイント、通称クリスタ）」の基本的な使い方を、はじめて触る人向けに整理して記述する。</p>
+
+    <details class="toc" open>
+      <summary>もくじ</summary>
+      <ol>
+        <li><a href="#about">クリスタとは</a></li>
+        <li><a href="#canvas">キャンバスをつくる</a></li>
+        <li><a href="#tools">基本の道具</a></li>
+        <li><a href="#layer">レイヤーのしくみ</a></li>
+        <li><a href="#keys">覚えておきたい操作</a></li>
+        <li><a href="#save">保存と書き出し</a></li>
+      </ol>
+    </details>
+
+    <h2 id="about">クリスタとは</h2>
+    <p>クリスタは、株式会社セルシスが開発しているペイントソフトである。イラストのほか、漫画、アニメーションの制作にも対応しており、ペンタブレットやタブレット端末と組み合わせて使う人が多い。</p>
+
+    <h2 id="canvas">キャンバスをつくる</h2>
+    <h3 id="new">新規作成の手順</h3>
+    <p>メニューの「ファイル」から「新規」を選ぶと、新しいキャンバスを作る画面が開く。作品の用途（イラスト、コミックなど）を選び、用紙のサイズ、解像度、表現色を決めてから作成する。</p>
+    <h3 id="dpi">解像度の目安</h3>
+    <p>解像度は、あとから変えると画質が落ちやすいため、最初に決めておくのが基本である。</p>
+    <ul>
+      <li>印刷を考えるイラスト：350dpi前後</li>
+      <li>SNSなど画面で見るだけのイラスト：72〜150dpi程度</li>
+      <li>漫画原稿：投稿先や入稿先の指定に従う</li>
+    </ul>
+    <div class="tip">ポイント：投稿先や印刷所がサイズや解像度を指定している場合は、必ずその指定に合わせる。</div>
+
+    <h2 id="tools">基本の道具</h2>
+    <h3 id="pen">ペンとブラシ</h3>
+    <p>線を描くときは、ツールパレットの「ペン」や「鉛筆」を使う。それぞれのツールには、線の太さや質感の異なる「サブツール」が用意されており、ブラシサイズや不透明度をツールプロパティで調整できる。</p>
+    <h3 id="eraser">消しゴム</h3>
+    <p>消しゴムツールで、描いた線や色を消せる。レイヤーごとに働くため、消したいものがのっているレイヤーを選んでから使う。</p>
+    <h3 id="select">選択範囲と塗りつぶし</h3>
+    <p>選択範囲ツールで範囲を囲むと、その中だけを塗ったり消したりできる。はみ出さずに色を塗りたいときは、選択範囲や「塗りつぶし」ツールを使うとよい。</p>
+
+    <h2 id="layer">レイヤーのしくみ</h2>
+    <p>レイヤーは、透明なシートを重ねるように絵を分けて描くための機能である。線画、色、影などを別のレイヤーに分けておくと、あとから一部だけを直しやすい。</p>
+    <h3 id="layer-type">レイヤーの使い分け</h3>
+    <ul>
+      <li>下書きと清書は別のレイヤーにする</li>
+      <li>色塗りは線画の下のレイヤーに置く</li>
+      <li>影やハイライトは、色のレイヤーの上に重ねて描く</li>
+      <li>関連するレイヤーは「フォルダー」にまとめると管理しやすい</li>
+    </ul>
+    <h3 id="blend">不透明度と合成モード</h3>
+    <p>レイヤーごとに不透明度を変えると、色の濃さを調整できる。また「乗算」などの合成モードを使うと、下の色と混ざり合うように重ねられるため、影の表現によく使われる。</p>
+
+    <h2 id="keys">覚えておきたい操作</h2>
+    <p>はじめのうちは、次の操作を覚えておくと作業が楽になる。（Macでは<kbd>Ctrl</kbd>を<kbd>Command</kbd>に読みかえる）</p>
+    <ul>
+      <li><kbd>Ctrl</kbd>＋<kbd>Z</kbd>：ひとつ前の操作を取り消す</li>
+      <li><kbd>Ctrl</kbd>＋<kbd>Y</kbd>：取り消した操作をやり直す</li>
+      <li><kbd>Ctrl</kbd>＋<kbd>S</kbd>：保存する</li>
+      <li><kbd>X</kbd>：メインカラーとサブカラーを切り替える</li>
+      <li><kbd>Space</kbd>を押しながらドラッグ：キャンバスを動かす</li>
+    </ul>
+
+    <h2 id="save">保存と書き出し</h2>
+    <h3 id="clip">作業用の保存</h3>
+    <p>通常の保存では、レイヤーを残したまま「.clip」形式で保存される。作業の続きをするためのファイルなので、完成後も大切にとっておく。</p>
+    <h3 id="export">画像として書き出す</h3>
+    <p>SNSに投稿したり、印刷に出したりするときは、「ファイル」の書き出し機能から、PNGやJPEGなどの画像にする。レイヤーを統合した画像として書き出されるため、元の.clipファイルは別に残る。</p>
+
+    <p class="notes">このページは学習記録として個人が作成したものであり、メニューの名称や操作はバージョンによって異なる場合がある。詳しくはセルシスの公式ヘルプを参照のこと。内容は今後の学習にあわせて加筆・修正される。</p>
+
+  </article>
+</main>
+<footer>
+  <p><a href="index.html">ホーム</a><a href="blog.html">ブログ</a><a href="column.html">コラム</a><a href="about.html">このサイトについて</a></p>
+  <p>© いろどり帖</p>
+</footer>
+</body>
+</html>
